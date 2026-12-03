@@ -1,1 +1,2 @@
 - [x] Add DermSight startup animation and clinical dashboard redesign
+- [ ] Refresh DermSight from a clean browser session, verify chat/image/report and responsive controls, fix reproducible failures, and rerun checks
